@@ -1,0 +1,540 @@
+:root {
+    --fondo-pantalla: #121212;
+    --fondo-caja: #1e1e1e;
+    --texto-principal: #ffffff;
+    --texto-secundario: #b3b3b3;
+    --color-primario: #00b5cc; 
+    --color-primario-hover: #008c9e;
+    --color-error: #ff5252;
+    --color-exito: #4caf50;
+    --borde-entrada: #333333;
+}
+
+html {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo-pantalla);
+    color: var(--texto-principal);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#aplicacion {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* ---- Estilos de la caja de logueo ---- */
+.caja-de-logueo {
+    background-color: var(--fondo-caja);
+    width: 100%;
+    max-width: 400px;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    margin-top: 12vh;
+}
+
+.titulo-caja {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: var(--color-primario);
+}
+
+.subtitulo-caja {
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+    margin-bottom: 25px;
+}
+
+/* ---- Estilos del formulario ---- */
+.formulario-autenticacion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.grupo-entrada {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.etiqueta-texto {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.entrada-texto {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--borde-entrada);
+    background-color: var(--fondo-pantalla);
+    color: var(--texto-principal);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.entrada-texto:focus {
+    border-color: var(--color-primario);
+}
+
+/* ---- Botones ---- */
+.boton-primario {
+    background-color: var(--color-primario);
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.boton-primario:hover {
+    background-color: var(--color-primario-hover);
+}
+
+.boton-secundario {
+    background: none;
+    border: none;
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 5px;
+    text-decoration: underline;
+}
+
+.boton-secundario:hover {
+    color: var(--texto-principal);
+}
+
+/* ---- Mensajes de estado ---- */
+.mensaje-error {
+    color: var(--color-error);
+    font-size: 0.9rem;
+    margin-top: 15px;
+    background: rgba(255, 82, 82, 0.1);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.mensaje-exito {
+    color: var(--color-exito);
+    font-size: 0.9rem;
+    margin-top: 15px;
+    background: rgba(76, 175, 80, 0.1);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.oculto {
+    display: none !important;
+}
+
+/* 
+   ---- Modo Claro ----
+*/
+body.tema-claro {
+    --fondo-pantalla: #f0f2f5;
+    --fondo-caja: #ffffff;
+    --texto-principal: #1a1a1a;
+    --texto-secundario: #555555;
+    --borde-entrada: #cccccc;
+    --fondo-tabla: #ffffff;
+    --borde-tabla: #e0e0e0;
+    --fila-hover: #e8f4f8;
+    --encabezado-tabla: #e0e0e0;
+}
+
+/* Base de colores del sistema para oscuro */
+:root {
+    --fondo-tabla: #1e1e1e;
+    --borde-tabla: #333333;
+    --fila-hover: #2a2d3e;
+    --encabezado-tabla: #252525;
+}
+
+/*
+   ---- ESTRUCTURA DEL SISTEMA ----
+*/
+.contenedor-sistema {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cabecera-sistema {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--fondo-caja);
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cabecera-sistema h2 {
+    color: var(--color-primario);
+    margin: 0;
+}
+
+.navegacion-principal {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.controles-cabecera {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.caja-principal {
+    background-color: var(--fondo-caja);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.barra-herramientas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.barra-herramientas input {
+    width: 100%;
+    max-width: 400px;
+}
+
+/*
+   ---- TABLA DE PERSONAJES ----
+*/
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid var(--borde-tabla);
+    -webkit-overflow-scrolling: touch;
+}
+
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--fondo-tabla);
+    text-align: left;
+    min-width: 500px; 
+}
+
+.tabla-datos th, .tabla-datos td {
+    padding: 15px;
+    border-bottom: 1px solid var(--borde-tabla);
+    white-space: nowrap; 
+}
+
+.tabla-datos th {
+    background-color: var(--encabezado-tabla);
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+.columna-ordenable {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s;
+}
+
+.columna-ordenable:hover {
+    background-color: rgba(0, 181, 204, 0.1);
+}
+
+.tabla-datos tr:hover {
+    background-color: var(--fila-hover);
+}
+
+.tabla-datos tr:last-child td {
+    border-bottom: none;
+}
+
+/*
+   ---- VENTANA MODAL (DETALLES Y EDICIÓN) ----
+*/
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.caja-modal {
+    background-color: var(--fondo-caja);
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-height: 90vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.boton-cerrar {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: var(--texto-secundario);
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-cerrar:hover {
+    color: var(--color-error);
+}
+
+.encabezado-detalle {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.imagen-personaje {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--color-primario);
+    margin-bottom: 15px;
+}
+
+.encabezado-detalle h3 {
+    font-size: 1.8rem;
+    color: var(--texto-principal);
+}
+
+.cuerpo-detalle p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: var(--texto-secundario);
+    border-bottom: 1px solid var(--borde-tabla);
+    padding-bottom: 8px;
+}
+
+.cuerpo-detalle strong {
+    color: var(--texto-principal);
+}
+
+.pie-detalle {
+    margin-top: 25px;
+    text-align: center;
+}
+
+/*
+   ---- MEDIA QUERIES (ADAPTABILIDAD MÓVIL) ----
+*/
+@media (max-width: 768px) {
+    #aplicacion {
+        padding: 10px;
+    }
+
+    .cabecera-sistema {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        padding: 20px 15px;
+    }
+
+    .cabecera-sistema nav.navegacion-principal {
+        justify-content: center;
+    }
+
+    .controles-cabecera {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .controles-cabecera button {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .caja-principal {
+        padding: 15px;
+    }
+
+    .barra-herramientas {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .barra-herramientas input {
+        max-width: 100%;
+    }
+}
+
+/*
+   ---- TABLA DE PERSONAJES ----
+*/
+.contenedor-tabla {
+    width: 100%;
+    overflow-x: auto; 
+    border-radius: 8px;
+    border: 1px solid var(--borde-tabla);
+}
+
+.tabla-datos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--fondo-tabla);
+    text-align: left;
+}
+
+.tabla-datos th, .tabla-datos td {
+    padding: 15px;
+    border-bottom: 1px solid var(--borde-tabla);
+}
+
+.tabla-datos th {
+    background-color: var(--encabezado-tabla);
+    font-weight: bold;
+    color: var(--color-primario);
+}
+
+.columna-ordenable {
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s;
+}
+
+.columna-ordenable:hover {
+    background-color: rgba(0, 181, 204, 0.1);
+}
+
+.tabla-datos tr:hover {
+    background-color: var(--fila-hover);
+}
+
+.tabla-datos tr:last-child td {
+    border-bottom: none;
+}
+
+/*
+   ---- VENTANA MODAL (DETALLES Y EDICIÓN) ----
+*/
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+}
+
+.caja-modal {
+    background-color: var(--fondo-caja);
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.boton-cerrar {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: var(--texto-secundario);
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton-cerrar:hover {
+    color: var(--color-error);
+}
+
+.encabezado-detalle {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.imagen-personaje {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--color-primario);
+    margin-bottom: 15px;
+}
+
+.encabezado-detalle h3 {
+    font-size: 1.8rem;
+    color: var(--texto-principal);
+}
+
+.cuerpo-detalle p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: var(--texto-secundario);
+    border-bottom: 1px solid var(--borde-tabla);
+    padding-bottom: 8px;
+}
+
+.cuerpo-detalle strong {
+    color: var(--texto-principal);
+}
+
+.pie-detalle {
+    margin-top: 25px;
+    text-align: center;
+}
